@@ -66,3 +66,31 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# RackBot colcon products
+/build/
+/install/
+/log/
+
+# vcstool-imported source; reproduce it from dependencies.repos
+/src/vendor/*
+!/src/vendor/.gitkeep
+
+# robot-specific or large local artifacts
+/calibration/
+/models/
+/weights/
+*.bag
+*.db3
+*.mcap
+*.jsonl
+
+# Never commit actual arm calibration files. The tracked README is a safe template.
+/src/rackbot_description/config/calibration/*.json
+!/src/rackbot_description/config/calibration/*.example.json
+
+# Python/editor noise
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/

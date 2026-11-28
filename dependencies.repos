@@ -1,0 +1,5 @@
+repositories:
+  so101_ros2:
+    type: git
+    url: https://github.com/adoodevv/so101_ros2.git
+    version: 3fb5182614b8e672ab8784b2a10b50656f976c9c
