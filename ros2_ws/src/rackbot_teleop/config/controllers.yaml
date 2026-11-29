@@ -1,0 +1,19 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    # The SO-101 driver enforces its calibrated range and URDF bounds.
+    enforce_command_limits: false
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    arm_forward_controller:
+      type: position_controllers/JointGroupPositionController
+    gripper_forward_controller:
+      type: position_controllers/JointGroupPositionController
+
+arm_forward_controller:
+  ros__parameters:
+    joints: [shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll]
+
+gripper_forward_controller:
+  ros__parameters:
+    joints: [gripper]

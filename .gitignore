@@ -68,13 +68,13 @@ Testing/
 .cache/
 
 # RackBot colcon products
-/build/
-/install/
-/log/
+build/
+install/
+log/
 
 # vcstool-imported source; reproduce it from dependencies.repos
-/src/vendor/*
-!/src/vendor/.gitkeep
+/ros2_ws/src/vendor/*
+!/ros2_ws/src/vendor/.gitkeep
 
 # robot-specific or large local artifacts
 /calibration/
@@ -86,8 +86,9 @@ Testing/
 *.jsonl
 
 # Never commit actual arm calibration files. The tracked README is a safe template.
-/src/rackbot_description/config/calibration/*.json
-!/src/rackbot_description/config/calibration/*.example.json
+/rack_follower.json
+/ros2_ws/src/rackbot_description/config/calibration/*.json
+!/ros2_ws/src/rackbot_description/config/calibration/*.example.json
 
 # Python/editor noise
 __pycache__/
